@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Decorative page shell */
+.app-shell {
+  background-color: #eef2f9;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -25%, rgba(13, 148, 136, 0.2), transparent 52%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.04) 0%, transparent 45%, rgba(99, 102, 241, 0.06) 100%);
+}
+
+.app-shell::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.9;
+  z-index: 0;
+}
+
+.text-gradient-brand {
+  background: linear-gradient(120deg, #0f766e 0%, #0e7490 38%, #4338ca 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-premium {
+  @apply relative overflow-hidden rounded-3xl border border-white/50 bg-white/55 backdrop-blur-xl;
+  box-shadow:
+    0 4px 6px -1px rgba(15, 23, 42, 0.06),
+    0 20px 40px -12px rgba(13, 148, 136, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.65) inset,
+    0 18px 44px -18px rgba(13, 148, 136, 0.18);
+}
+
+.card-premium::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ea580c, #0d9488, #6366f1);
+  opacity: 0.85;
+}
+
+@page {
+  margin: 1.2cm;
+}
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

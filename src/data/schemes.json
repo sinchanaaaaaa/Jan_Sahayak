@@ -1,0 +1,304 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN Samman Nidhi",
+    "category": "Agriculture",
+    "description": "Direct income support of ₹6,000 per year in three equal instalments to landholding farmer families.",
+    "benefits": "₹6,000/year in 3 instalments credited to bank account",
+    "eligibilitySummary": "Small/marginal farmers with cultivable land; family income criteria as per scheme norms.",
+    "officialUrl": "https://pmkisan.gov.in/",
+    "nextSteps": [
+      "Register and complete e-KYC on the official PM-KISAN portal (Aadhaar and mobile as per site rules).",
+      "Link correct land / cultivator records and bank account; fix mismatches at CSC or agriculture helpdesk if needed.",
+      "Check “Beneficiary Status / Payment” on the portal; keep KYC and land details updated for releases."
+    ],
+    "criteria": {
+      "occupation": ["Farmer"],
+      "landOwned": true,
+      "maxIncome": 1000000,
+      "minAge": 18,
+      "maxAge": 100
+    }
+  },
+  {
+    "id": "pm-fasal-bima",
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "category": "Agriculture",
+    "description": "Affordable crop insurance against natural calamities, pests and diseases for notified crops.",
+    "benefits": "Crop insurance cover with subsidised premium for farmers",
+    "eligibilitySummary": "Farmers growing notified crops in notified areas; loanee and non-loanee farmers.",
+    "officialUrl": "https://pmfby.gov.in/",
+    "nextSteps": [
+      "Confirm your crop/area is notified in the current season and note the insurer’s enrolment window.",
+      "Enrol through your bank (loanee) or insurer/online channel (non-loanee) and pay the subsidised premium on time.",
+      "For any loss, notify the insurer/official channel within the cut-off; keep field photos and intimation reference."
+    ],
+    "criteria": {
+      "occupation": ["Farmer"],
+      "maxIncome": 800000,
+      "categories": ["General", "OBC", "SC", "ST"]
+    }
+  },
+  {
+    "id": "kisan-credit",
+    "name": "Kisan Credit Card (KCC)",
+    "category": "Agriculture",
+    "description": "Short-term credit for cultivation and allied activities through a simplified single-window system.",
+    "benefits": "Timely credit at concessional interest for crop production and allied needs",
+    "eligibilitySummary": "Tenant farmers, sharecroppers and owner cultivators engaged in agriculture.",
+    "officialUrl": "https://www.rbi.org.in/",
+    "nextSteps": [
+      "Visit a scheduled commercial / cooperative / RRB branch offering KCC with identity, land tenancy/cultivation proof and passport photos.",
+      "Submit the bank’s KCC application; clarify crop-wise limit and validity period with the branch.",
+      "Renew / enhance limit when advised; route repayment through crop proceeds as per sanction letter."
+    ],
+    "criteria": {
+      "occupation": ["Farmer"],
+      "landOwned": true,
+      "minAge": 18,
+      "maxAge": 75
+    }
+  },
+  {
+    "id": "pm-awas-rural",
+    "name": "PMAY-G (Rural Housing)",
+    "category": "Women & Child",
+    "description": "Financial assistance for construction of pucca house with basic amenities for rural households.",
+    "benefits": "Up to ₹1.2 lakh assistance in plain areas (enhanced in difficult areas)",
+    "eligibilitySummary": "Houseless or kutcha house; priority to women-headed households and vulnerable groups.",
+    "officialUrl": "https://pmayg.nic.in/",
+    "nextSteps": [
+      "Check SECC/gram sabha list and your state’s PMAY-G selection process with the Gram Panchayat or block office.",
+      "When the registration / application window opens, apply with family ID, Aadhaar, and house-site documents as required.",
+      "Open/seed the bank account for direct benefit transfer; follow construction milestones and inspection by PRIs as per SOP."
+    ],
+    "criteria": {
+      "maxIncome": 300000,
+      "categories": ["SC", "ST", "OBC", "General"],
+      "minAge": 18
+    }
+  },
+  {
+    "id": "beti-bachao",
+    "name": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child",
+    "description": "Small savings scheme for girl child education and marriage expenses with attractive interest.",
+    "benefits": "Tax benefits under 80C; higher interest rate on deposits till maturity",
+    "eligibilitySummary": "Account can be opened for girl child below 10 years by parent/guardian.",
+    "officialUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/SSA.aspx",
+    "nextSteps": [
+      "Carry parent/guardian & child KYC, birth certificate, and photos to a post office or authorised bank branch.",
+      "Open the SSY account; set standing instructions for minimum annual deposit as per current rules.",
+      "Use passbook/online view to track interest; plan partial withdrawal for education per scheme conditions."
+    ],
+    "criteria": {
+      "gender": ["Female"],
+      "maxIncome": 1500000,
+      "minAge": 21,
+      "maxAge": 59
+    }
+  },
+  {
+    "id": "matru-vandana",
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "category": "Women & Child",
+    "description": "Maternity benefit programme for pregnant women and lactating mothers for first live birth.",
+    "benefits": "Cash incentive of ₹5,000 in instalments (conditional on health/nutrition milestones)",
+    "eligibilitySummary": "Pregnant/lactating mothers (except regular government employees) for first child.",
+    "officialUrl": "https://pmmvy.nic.in/",
+    "nextSteps": [
+      "Enrol early at Anganwadi/health facility with Aadhaar, bank passbook, and MCP card as per your state’s flow.",
+      "Complete ANC, immunisation, and nutrition contacts so instalments can be released on time.",
+      "If amount is not credited, contact the same facility or district programme office with your registration ID."
+    ],
+    "criteria": {
+      "gender": ["Female"],
+      "maxIncome": 500000,
+      "minAge": 19,
+      "maxAge": 44
+    }
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Healthcare",
+    "description": "Health coverage of ₹5 lakh per family per year for secondary and tertiary care hospitalisation.",
+    "benefits": "Cashless treatment at empanelled hospitals across India",
+    "eligibilitySummary": "Families identified as deprived/rural-urban poor as per SECC database in participating states.",
+    "officialUrl": "https://pmjay.gov.in/",
+    "nextSteps": [
+      "Check family eligibility and download/print the PM-JAY e-card from the NHA or state app/website.",
+      "Carry the e-card and a valid ID to an empanelled hospital; use the help desk for cashless admission process.",
+      "For grievances, use the hospital’s help desk, state call centre, or NHA channels listed on the official site."
+    ],
+    "criteria": {
+      "maxIncome": 500000,
+      "categories": ["SC", "ST", "OBC", "General"],
+      "minAge": 0,
+      "maxAge": 100
+    }
+  },
+  {
+    "id": "pm-jan-arogya",
+    "name": "AB PM-JAY (Income Proxy Model – Demo)",
+    "category": "Healthcare",
+    "description": "Illustrative rule-set for hackathon demo: lower income households get priority under expanded checks.",
+    "benefits": "Hospitalisation cover up to ₹5 lakh/family/year at empaneled facilities",
+    "eligibilitySummary": "Annual income below threshold; vulnerable categories prioritized in this demo logic.",
+    "officialUrl": "https://pmjay.gov.in/",
+    "nextSteps": [
+      "Use this demo result only as guidance — verify coverage on PM-JAY/NHA portal using correct SECC/registration IDs.",
+      "If eligible, generate/update your e-card before planned hospitalisation.",
+      "Contact empanelled hospital pre-authorisation cell with discharge summary for reimbursement-only cases as per policy."
+    ],
+    "criteria": {
+      "maxIncome": 400000,
+      "occupation": ["Farmer", "Unemployed", "Working", "Student"],
+      "categories": ["SC", "ST", "OBC", "General"]
+    }
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM SVANidhi (Street Vendors)",
+    "category": "Employment",
+    "description": "Micro-credit facility to street vendors for working capital and livelihood resilience.",
+    "benefits": "Collateral-free loan up to ₹10,000 with interest subsidy on timely repayment",
+    "eligibilitySummary": "Street vendors identified in urban surveys or with certificate of vending.",
+    "officialUrl": "https://pmsvanidhi.mohua.gov.in/",
+    "nextSteps": [
+      "Obtain/verify street-vendor ID or ULB survey reference as required by your city’s rules.",
+      "Apply on the PM SVANidhi portal; upload KYC, vending location photo, and bank account details.",
+      "After first loan, repay on time to become eligible for the next tranche/interest subsidy as per current MoHUA notice."
+    ],
+    "criteria": {
+      "occupation": ["Working", "Unemployed"],
+      "maxIncome": 400000,
+      "minAge": 18,
+      "maxAge": 62,
+      "landOwned": false
+    }
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma",
+    "category": "Employment",
+    "description": "End-to-end support for traditional artisans and craftspeople with skill training and toolkit incentive.",
+    "benefits": "Skill training, toolkit incentive up to ₹15,000 and collateral-free credit support",
+    "eligibilitySummary": "Artisan engaged in one of 18 traditional trades; age 18–50; family not government employee.",
+    "officialUrl": "https://pmvishwakarma.gov.in/",
+    "nextSteps": [
+      "Register on the PM Vishwakarma portal, select your trade, and keep mobile/Aadhaar ready for verification.",
+      "Attend the training schedule if allotted; complete skill assessment to unlock toolkit support.",
+      "Open a bank account in your name for DBT; follow the credit tranche process with the partner bank as displayed on the portal."
+    ],
+    "criteria": {
+      "occupation": ["Working"],
+      "minAge": 18,
+      "maxAge": 50,
+      "maxIncome": 600000,
+      "education": ["Below 10th", "10th Pass", "12th Pass", "Graduate", "Post Graduate"]
+    }
+  },
+  {
+    "id": "pm-mudra",
+    "name": "PM MUDRA Yojana",
+    "category": "Employment",
+    "description": "Loans up to ₹10 lakh to micro enterprises for income-generating activities (Shishu/Kishor/Tarun).",
+    "benefits": "Non-collateral loans for micro business units at competitive rates",
+    "eligibilitySummary": "Individuals and small businesses needing credit for trading, services or manufacturing.",
+    "officialUrl": "https://www.mudra.org.in/",
+    "nextSteps": [
+      "Prepare a short business plan, KYC, and address proof; choose Shishu/Kishor/Tarun by loan size needed.",
+      "Apply at a bank, NBFC, or MFI that offers MUDRA; ask for the MUDRA application annexure.",
+      "On sanction, use funds only for the stated business purpose; track repayment for future limits."
+    ],
+    "criteria": {
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": 1200000,
+      "occupation": ["Working", "Unemployed"]
+    }
+  },
+  {
+    "id": "pm-scholarship-minorities",
+    "name": "Pre-Matric Scholarship (Minorities – Demo)",
+    "category": "Education",
+    "description": "Demo scheme: scholarship support for minority students from class 1 to 10 (simplified eligibility).",
+    "benefits": "Maintenance allowance and fee reimbursement (demo values)",
+    "eligibilitySummary": "Student from minority community; parental income below threshold; studying in India.",
+    "officialUrl": "https://scholarships.gov.in/",
+    "nextSteps": [
+      "Create/refresh your National Scholarship Portal (NSP) account and select the correct scheme and academic year.",
+      "Get your school/institute to verify the application; upload income, community, and previous mark sheets as asked.",
+      "Track “Application status” and respond to any query before the deadline; keep Aadhaar-seeded account for DBT."
+    ],
+    "criteria": {
+      "occupation": ["Student"],
+      "maxIncome": 200000,
+      "minAge": 6,
+      "maxAge": 17,
+      "education": ["Below 10th", "10th Pass"]
+    }
+  },
+  {
+    "id": "national-scholarship",
+    "name": "National Means cum Merit Scholarship",
+    "category": "Education",
+    "description": "Scholarship to meritorious students of economically weaker sections to reduce drop-out after class 8.",
+    "benefits": "₹12,000 per annum from class 9 to 12",
+    "eligibilitySummary": "Students who cleared class 8 with minimum marks; parental income below ₹3.5 lakh/year.",
+    "officialUrl": "https://scholarships.gov.in/",
+    "nextSteps": [
+      "Apply in the NSP window for NMMS; keep class 8 marks card and income certificate as per state format ready.",
+      "Institute and district verification must be completed—follow up with your school nodal teacher.",
+      "Maintaining annual promotion and minimum attendance is usually required for renewal; check the latest NSP notice."
+    ],
+    "criteria": {
+      "occupation": ["Student"],
+      "maxIncome": 350000,
+      "minAge": 13,
+      "maxAge": 18,
+      "education": ["10th Pass", "12th Pass"]
+    }
+  },
+  {
+    "id": "pm-yas",
+    "name": "PM Young Achievers Scheme (Demo)",
+    "category": "Education",
+    "description": "Hackathon demo: higher-education incentive for graduates from low-income households.",
+    "benefits": "One-time grant for skill certification fees (demo)",
+    "eligibilitySummary": "Graduate or above; age 21–35; annual income under ₹4 lakh.",
+    "officialUrl": "https://www.education.gov.in/",
+    "nextSteps": [
+      "Treat this entry as illustrative—watch your state higher-education / skill department notice for real schemes.",
+      "Keep graduation certificates, income proof, and fee receipts ready in PDF for any online form.",
+      "Apply only through official portals; avoid agents who demand upfront fees."
+    ],
+    "criteria": {
+      "occupation": ["Student", "Working", "Unemployed"],
+      "minAge": 21,
+      "maxAge": 35,
+      "maxIncome": 400000,
+      "education": ["Graduate", "Post Graduate"]
+    }
+  },
+  {
+    "id": "pm-kisan-samman-alt",
+    "name": "Soil Health Card (Demo Bundle)",
+    "category": "Agriculture",
+    "description": "Demo entry: soil testing and advisory for farmers to improve productivity (simplified rules).",
+    "benefits": "Free soil health card and crop-wise fertiliser recommendations",
+    "eligibilitySummary": "Farmers with operational land holding; priority small and marginal farmers.",
+    "officialUrl": "https://soilhealth.dac.gov.in/",
+    "nextSteps": [
+      "Request soil sampling through your agriculture extension officer or state soil-health app as applicable.",
+      "Collect the printed/digital soil health card and follow recommended fertiliser/lime doses per crop.",
+      "Re-sample after about three years or when changing cropping pattern significantly."
+    ],
+    "criteria": {
+      "occupation": ["Farmer"],
+      "landOwned": true,
+      "maxIncome": 900000
+    }
+  }
+]
